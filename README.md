@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Registro de Proveedores
 
 ## Estudiante
@@ -25,3 +26,6 @@ Aplicación desarrollada en Vue.js para registrar y mostrar proveedores.
 npm install
 npm run dev
 ```
+=======
+# Portillo-Gonzales-Luis-Gerardo-proveedores
+>>>>>>> c45657cebafb7e700ade34fa721d1b0c147e064f
